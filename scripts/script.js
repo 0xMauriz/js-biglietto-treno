@@ -14,13 +14,17 @@ if (eta < 18) {
  console.log(costoMinorenni2Dec)
 }
 
+//Tariffa scontata per anziani
+
 else if (eta > 65) {
     costoAnziani = prezzoTotale - (prezzoTotale / 100 * 40);
     costoAnziani2Dec = costoAnziani.toFixed(2);
     console.log(costoAnziani2Dec)
 }
 
+//Tariffa base
+
 else {
-    prezzoTotale2Dec = costoMinorenni.toFixed(2);
-    console.log(prezzoTotale2Dec)
+    costoTotale2Dec = costoMinorenni.toFixed(2);
+    console.log(costoTotale2Dec)
 }
